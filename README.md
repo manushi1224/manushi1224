@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/manushi-oza-704594231"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://manushi-oza-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-B5293A?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://github.com/manushi1224"><img src="https://komarev.com/ghpvc/?username=manushi1224&label=Profile+views&color=0e75b6&style=for-the-badge" alt="Profile views" /></a>
 </p>
 
