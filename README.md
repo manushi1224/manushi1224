@@ -1,28 +1,68 @@
-![manushi1224](https://komarev.com/ghpvc/?username=manushi1224&label=Profile%20views&color=0e75b6&style=flat)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manushi-oza-704594231) 
+<h1 align="center">Hi, I'm Manushi Oza 👋</h1>
 
-<!--
-**manushi1224/manushi1224** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Full Stack Developer</b> building with React, TypeScript, Go and Node.js
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://linkedin.com/in/manushi-oza-704594231"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/manushi1224"><img src="https://komarev.com/ghpvc/?username=manushi1224&label=Profile+views&color=0e75b6&style=for-the-badge" alt="Profile views" /></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
 
-### 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=flat&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=flat&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=flat&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
+I'm a Full Stack Developer with 3 years of experience building and maintaining web applications, across both frontend and backend: features, APIs, service integrations and performance. I've also worked with AI-powered features.
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=manushi1224&theme=react&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+I like understanding how things work behind the scenes, not just getting them to work.
 
-### 📊 GitHub Stats:
+## What I work on
 
-<img src="https://github-readme-stats.vercel.app/api?username=manushi1224&theme=react&hide_border=false&include_all_commits=false&count_private=true"></img>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=manushi1224&theme=react&hide_border=false"></img>
+- **Full-stack apps:** building and maintaining them end to end, with responsive React and TypeScript frontends.
+- **Backends:** services and REST APIs in Go and Node.js, plus authentication, databases and third-party APIs.
+- **AI and search:** exploring semantic search, vector embeddings and RAG.
+- **Quality:** improving application performance and development workflows.
 
+## Tech stack
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,go,python,java" height="32" alt="JavaScript, TypeScript, Go, Python, Java" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css" height="32" alt="React, Next.js, Redux, Tailwind CSS, HTML5, CSS3" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,go,fastapi,graphql" height="32" alt="Node.js, Express, Go, FastAPI, GraphQL" /><br/><code>REST APIs</code></td>
+  </tr>
+  <tr>
+    <td><b>Data and tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,gcp,git,github" height="32" alt="MySQL, MongoDB, Docker, Google Cloud, Git, GitHub" /></td>
+  </tr>
+  <tr>
+    <td><b>AI and search</b></td>
+    <td><code>Semantic search</code> <code>Vector embeddings</code> <code>RAG</code></td>
+  </tr>
+</table>
+
+## GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manushi1224&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manushi1224&theme=default" width="70%" alt="GitHub profile details" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=manushi1224&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=manushi1224&theme=default" width="34.5%" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=manushi1224&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=manushi1224&theme=default" width="34.5%" alt="Top languages" />
+  </picture>
+</p>
